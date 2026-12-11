@@ -27,10 +27,6 @@
   --taille-xl: 1.4375rem;
   --taille-2xl: 1.75rem;
   --taille-3xl: 2.0625rem;
-  --graisse-regular: 400;
-  --graisse-semibold: 600;
-  --graisse-bold: 700;
-  --graisse-extrabold: 800;
   /* string */
   --type-sans-serif: "Public Sans", sans-serif;
   --type-monospace: "Chivo Mono", monospace;
@@ -60,18 +56,42 @@
 
 
 @font-face {
-  font-family: "Public Sans";
-  src: url("medias/Fonts/Public-sans.woff2") format("woff2");
+  font-family: "Public Sans Regular";
+  src: url("medias/Fonts/PublicSans-Regular.ttf") format("truetype");
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Chivo Mono";
-  src: url("medias/Fonts/Chivo-mono.woff2") format("woff2");
+  font-family: "Public Sans Bold";
+  src: url("medias/Fonts/PublicSans-Bold.ttf") format("truetype");
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Public Sans ExtraBold";
+  src: url("medias/Fonts/PublicSans-ExtraBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Chivo Mono SemiBold";
+  src: url("medias/Fonts/ChivoMono-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Chivo Mono ExtraBold";
+  src: url("medias/Fonts/ChivoMono-ExtraBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
   font-display: swap;
 }
 
@@ -81,92 +101,92 @@
 }
 .Titreh1{
   font-size: var(--taille-3xl);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono ExtraBold", monospace;
   line-height: 1.05;
 }
 .Titresite{
   font-size: var(--taille-lg);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.25;
 }
 .Titrepartie{
   font-size: var(--taille-sm);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-extrabold);
+  font-family: "Public Sans ExtraBold", sans-serif;
+  font-weight: 800;
   letter-spacing: 1px;
   line-height: 1.2;
   text-transform: uppercase;
 }
 .Titreh2{
   font-size: var(--taille-2xl);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono ExtraBold", monospace;
   line-height: 1.1;
 }
 .bouton{
   font-size: var(--taille-base);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-bold);
+  font-family: "Public Sans Bold", sans-serif;
+  font-weight: 700;
   line-height: 1.2;
 }
 .Textecourant{
   font-size: var(--taille-base);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-regular);
+  font-family: "Public Sans Regular", sans-serif;
+  font-weight: 400;
   line-height: 1.55;
 }
 .Titrejeu{
   font-size: var(--taille-lg);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.25;
 }
 .Descriptionjeu{
   font-size: var(--taille-sm);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-regular);
+  font-family: "Public Sans Regular", sans-serif;
+  font-weight: 400;
   line-height: 1.45;
 }
 .Citationettitre{
   font-size: var(--taille-xl);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.2;
 }
 .Textefindepage{
   font-size: var(--taille-sm);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-regular);
+  font-family: "Public Sans Regular", sans-serif;
+  font-weight: 400;
   line-height: 1.45;
 }
 .Descriptifdbutdepage{
   font-size: var(--taille-lg);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-regular);
+  font-family: "Public Sans Regular", sans-serif;
+  font-weight: 400;
   line-height: 1.45;
 }
 .Chiffretape{
   font-size: var(--taille-2xl);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono ExtraBold", monospace;
   line-height: 1.1;
 }
 .tapetexte{
   font-size: var(--taille-lg);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.25;
 }
 .Textecourantengras{
   font-size: var(--taille-base);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-bold);
+  font-family: "Public Sans Bold", sans-serif;
+  font-weight: 700;
   line-height: 1.55;
 }
 .Titresitebasdepage{
   font-size: var(--taille-xl);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.2;
 }
 .Fildarianne{
   font-size: var(--taille-sm);
-  font-family: var(--type-sans-serif);
-  font-weight: var(--graisse-regular);
+  font-family: "Public Sans Regular", sans-serif;
+  font-weight: 400;
   line-height: 1.45;
 }
 
@@ -179,7 +199,7 @@
 
 body {
   margin: var(--echelle-espacement-none);
-  font-family: var(--type-sans-serif);
+  font-family: "Public Sans Regular", sans-serif;
   font-size: var(--taille-base);
   line-height: 1.55;
   color: var(--texte-primaire);
@@ -194,18 +214,21 @@ video {
 }
 
 h1,
-h2 {
+h2,
+h3 {
   margin: var(--echelle-espacement-none) var(--echelle-espacement-none) var(--taille-sm);
-  font-family: var(--type-monospace);
-  font-weight: var(--graisse-extrabold);
   line-height: 1.1;
 }
 
+h1,
+h2 {
+  font-family: "Chivo Mono ExtraBold", monospace;
+  font-weight: 800;
+}
+
 h3 {
-  margin: var(--echelle-espacement-none) var(--echelle-espacement-none) var(--taille-sm);
-  font-family: var(--type-monospace);
-  font-weight: var(--graisse-semibold);
-  line-height: 1.1;
+  font-family: "Chivo Mono SemiBold", monospace;
+  font-weight: 600;
 }
 
 p,
@@ -219,6 +242,10 @@ blockquote {
 
 a {
   color: inherit;
+}
+
+strong {
+  font-family: "Public Sans Bold", sans-serif;
 }
 
 main > * {
@@ -240,9 +267,9 @@ main > * {
   display: inline-flex;
   align-items: center;
   gap: var(--base);
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   font-size: var(--taille-lg);
-  font-weight: var(--graisse-semibold);
+  font-weight: 600;
   line-height: 1.25;
   text-decoration: none;
 }
@@ -300,9 +327,9 @@ main > * {
 }
 
 .menu-list a {
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono ExtraBold", monospace;
   font-size: var(--taille-2xl);
-  font-weight: var(--graisse-extrabold);
+  font-weight: 800;
   text-decoration: none;
 }
 
@@ -328,7 +355,8 @@ main > * {
   background-color: var(--fond-cadre-titre);
   color: var(--bouton-cta);
   font-size: var(--taille-sm);
-  font-weight: var(--graisse-bold);
+  font-family: "Public Sans Bold", sans-serif;
+  font-weight: 700;
   line-height: 1.2;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -345,7 +373,8 @@ main > * {
   padding: var(--taille-sm) var(--echelle-espacement-base);
   border-radius: var(--base);
   font: inherit;
-  font-weight: var(--graisse-bold);
+  font-family: "Public Sans Bold", sans-serif;
+  font-weight: 700;
   line-height: 1.2;
   text-decoration: none;
 }
@@ -432,7 +461,8 @@ main > * {
   background-color: var(--fond-cadre-titre);
   color: var(--bouton-cta);
   font-size: var(--taille-sm);
-  font-weight: var(--graisse-extrabold);
+  font-family: "Public Sans ExtraBold", sans-serif;
+  font-weight: 800;
   line-height: 1.2;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -484,9 +514,9 @@ main > * {
 .step::before {
   content: counter(etape);
   grid-row: 1 / 3;
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono ExtraBold", monospace;
   font-size: var(--taille-2xl);
-  font-weight: var(--graisse-extrabold);
+  font-weight: 800;
   line-height: 1.1;
   color: var(--texte-chiffre-etape);
 }
@@ -509,9 +539,9 @@ main > * {
 }
 
 .quote-section blockquote p {
-  font-family: var(--type-monospace);
+  font-family: "Chivo Mono SemiBold", monospace;
   font-size: var(--taille-xl);
-  font-weight: var(--graisse-semibold);
+  font-weight: 600;
   line-height: 1.2;
 }
 
