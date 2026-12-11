@@ -48,7 +48,7 @@
         </p>
 
         <figure class="hero-figure">
-          <img src="medias/img/archipel-accueil.webp" alt="Plateau de jeu de stratégie représentant une carte géographique parsemée de petits pions en bois colorés et bordée d'une rangée de cartes">
+          <img src="medias/img/archipel-accueil.webp" alt="Plateau de jeu de stratégie représentant une carte géographique parsemée de petits pions en bois colorés et bordée d'une rangée de cartes" data-full-img="medias/img/archipel-accueil.webp">
           <figcaption>La carte d'Archipel : des îles, des routes, et des voisins à convaincre.</figcaption>
         </figure>
       </section>
@@ -118,10 +118,10 @@
         <h2 class="section-title">En images</h2>
         <ul class="gallery-list">
           <li>
-            <img src="medias/img/fiche-galerie-1-archipel.webp" alt="Gros plan sur un plateau de jeu de stratégie avec des figurines, des pions en bois et des jetons colorés" loading="lazy">
+            <img src="medias/img/fiche-galerie-1-archipel.webp" alt="Gros plan sur un plateau de jeu de stratégie avec des figurines, des pions en bois et des jetons colorés" loading="lazy" data-full-img="medias/img/fiche-galerie-1-archipel.webp">
           </li>
           <li>
-            <img src="medias/img/fiche-galerie-2-archipel.avif" alt="Plateau d'Archipel vu de près, avec ses cartes, ses pions et ses territoires" loading="lazy">
+            <img src="medias/img/fiche-galerie-2-archipel.avif" alt="Plateau d'Archipel vu de près, avec ses cartes, ses pions et ses territoires" loading="lazy" data-full-img="medias/img/fiche-galerie-2-archipel.avif">
           </li>
         </ul>
       </section>
@@ -189,5 +189,21 @@
 
       <p class="copyright">© 2027 Le Dé Rouge — association loi 1901</p>
     </footer>
+    <dialog id="lightbox" aria-label="Visionneuse d’images">
+      <figure>
+        <img alt="">
+        <figcaption></figcaption>
+      </figure>
+      <button class="previous" type="button" aria-label="Photo précédente">
+        <img src="medias/icones/icône.svg" alt="" width="24" height="24">
+      </button>
+      <button class="close" type="button" aria-label="Fermer la photo">
+        <img src="medias/icones/bouton fermer.svg" alt="" width="24" height="24">
+      </button>
+      <button class="next" type="button" aria-label="Photo suivante">
+        <img src="medias/icones/icône.svg" alt="" width="24" height="24">
+      </button>
+    </dialog>
+    <script src="src/script.js" defer></script>
   </body>
 </html>

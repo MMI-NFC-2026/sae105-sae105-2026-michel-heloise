@@ -266,4 +266,4 @@ Les données du formulaire de contact servent uniquement à répondre à votre d
 
 **Crédits**
 
-Site réalisé par [prénom et nom], étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : [auteurs, Unsplash]. Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).
+Site réalisé par Héloise Michel, étudiante en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : Photographies : 2H Media, Amos K, Moustafa Neamatalla, Michał Bożek, Karthik Balakrishnan, Jerry Wang, Anastassia Anufrieva, Lawrence Chismorie, Robert Coelho, Fox &amp; Hyde et Michał Parzuchowski sur Unsplash. Vidéo : RDNE Stock project sur Pexels. Polices : Chivo Mono (LICENCE SIL OPEN FONT Version 1.1) et Public sans (LICENCE SIL OPEN FONT Version 1.1) . Icônes : Lucide (licence ISC).

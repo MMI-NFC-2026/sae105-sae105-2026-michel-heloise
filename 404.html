@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page introuvable — Le Dé Rouge</title>
+    <meta name="description" content="La page que vous recherchez est introuvable.">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="medias/icones/logo-hexagone.svg" alt="">
+        Le Dé Rouge
+      </a>
+
+      <button class="menu-button" type="button" popovertarget="menu">
+        <img src="medias/icones/menu.svg" alt="">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <button class="menu-close" type="button" popovertarget="menu" popovertargetaction="hide">
+          <img src="medias/icones/bouton fermer.svg" alt="">
+        </button>
+        <ul class="menu-list">
+          <li><a href="jeux.html">Les jeux</a></li>
+          <li><a href="la-ludotheque.html">La ludothèque</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="error-title">
+        <h1 class="Titreh1" id="error-title">Erreur 404</h1>
+        <h2 class="Titreh2">Oups, ce pion a glissé sous la table !</h2>
+        <p class="Textecourant">
+          La page que vous cherchez n'existe pas ou a été rangée dans la mauvaise boîte. Pas de panique : ça arrive, ce n'est pas grave.
+          <a href="index.html">Retour à l’accueil</a>
+        </p>
+        <p>
+          <a class="btn" href="index.html">
+            Page d’accueil
+            <img src="medias/icones/icône.svg" alt="">
+          </a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="medias/icones/logo-hexagone.svg" alt="">
+        Le Dé Rouge
+      </a>
+
+      <section class="footer-info">
+        <p><strong>Ludothèque associative</strong></p>
+        <p>7 place des Halles, 25400 Audincourt</p>
+        <p>
+          mercredi 14 h – 19 h · vendredi 17 h – 23 h<br>
+          samedi 10 h – 18 h · dimanche 14 h – 18 h
+        </p>
+      </section>
+
+      <ul class="footer-contact">
+        <li>
+          <img src="medias/icones/courriel.svg" alt="">
+          <a href="mailto:bonjour@lederouge.fr">bonjour@lederouge.fr</a>
+        </li>
+        <li>
+          <img src="medias/icones/telephone.svg" alt="">
+          <a href="tel:+33353010033">03 53 01 00 33</a>
+        </li>
+      </ul>
+
+      <nav aria-label="Navigation pied de page">
+        <ul class="footer-links">
+          <li><a href="jeux.html">Les jeux</a></li>
+          <li><a href="la-ludotheque.html">La ludothèque</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Le Dé Rouge — association loi 1901</p>
+    </footer>
+  </body>
+</html>

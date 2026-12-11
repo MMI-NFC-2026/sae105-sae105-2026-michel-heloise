@@ -699,17 +699,18 @@ main > * {
 
 .game-specs {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
-  gap: var(--taille-sm);
+  grid-template-columns: 1fr;
+  gap: 0;
   margin: 0 0 var(--echelle-espacement-xl);
-  padding: 0;
+  padding: var(--base);
+  border-radius: var(--base);
+  background-color: var(--fond-secondaire);
 }
 
 .spec-item {
   padding: var(--echelle-espacement-base);
-  border: 1px solid var(--quadrillage);
-  border-radius: var(--base);
-  background-color: var(--fond-secondaire);
+  border: 0;
+  background: none;
 }
 
 .spec-item dt {
@@ -732,11 +733,6 @@ main > * {
 .checklist img,
 .contact-details img {
   width: var(--taille-base);
-}
-
-.gallery-list img {
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
 }
 
 /* Formulaires et coordonnées */
@@ -873,6 +869,10 @@ main > * {
   gap: var(--echelle-espacement-base);
 }
 
+.gallery-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .partners-list {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--base);
@@ -913,10 +913,6 @@ main > * {
 }
 
 @media (min-width: 48rem) {
-  .gallery-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .filter-form {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -941,4 +937,109 @@ main > * {
   .partners-list li {
     padding: var(--echelle-espacement-base);
   }
+}
+
+#lightbox[open] {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem;
+  grid-template-rows: minmax(0, 1fr) auto;
+  align-items: center;
+  justify-items: center;
+  column-gap: var(--echelle-espacement-base);
+  row-gap: var(--base);
+  width: min(94vw, 72rem);
+  max-width: none;
+  max-height: 90vh;
+  overflow: auto;
+  margin: auto;
+  padding: var(--echelle-espacement-base);
+  border: 0;
+  border-radius: var(--base);
+  background-color: var(--fond-secondaire-sombre);
+  color: var(--texte-inverse);
+}
+
+#lightbox::backdrop {
+  background-color: var(--fond-secondaire-sombre);
+}
+
+#lightbox figure {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1;
+  justify-items: center;
+  min-width: 0;
+  width: 100%;
+  gap: var(--base);
+  margin: 0;
+}
+
+#lightbox figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+}
+
+#lightbox figcaption {
+  color: var(--texte-inverse-secondaire);
+  text-align: center;
+}
+
+#lightbox button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  min-width: 2.75rem;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  padding: var(--base);
+  border: 1px solid var(--bouton-cta);
+  border-radius: var(--base);
+  background-color: var(--bouton-cta);
+  color: var(--texte-inverse);
+  font: inherit;
+  cursor: pointer;
+}
+
+#lightbox .previous {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#lightbox .close {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+#lightbox .next {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+#lightbox button img {
+  display: block;
+  width: var(--taille-base);
+  height: var(--taille-base);
+}
+
+#lightbox .previous img {
+  transform: scaleX(-1);
+}
+
+#lightbox button:focus-visible {
+  outline: 3px solid var(--texte-inverse-secondaire);
+  outline-offset: 2px;
+}
+
+.hero-figure img[data-full-img],
+.gallery-list img[data-full-img] {
+  cursor: zoom-in;
+}
+
+.hero-figure img[data-full-img]:focus-visible,
+.gallery-list img[data-full-img]:focus-visible {
+  outline: 3px solid var(--texte-chiffre-etape);
+  outline-offset: 3px;
 }
