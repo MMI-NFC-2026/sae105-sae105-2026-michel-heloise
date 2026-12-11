@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les jeux — Le Dé Rouge</title>
+    <meta name="description" content="Plus de 800 jeux à emprunter : découvrez notre sélection de jeux coopératifs, d'ambiance, de famille et de stratégie à la ludothèque Le Dé Rouge.">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="medias/icones/logo-hexagone.svg" alt="">
+        Le Dé Rouge
+      </a>
+
+      <button class="menu-button" type="button" popovertarget="menu">
+        <img src="medias/icones/menu.svg" alt="Ouvrir le menu">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <button class="menu-close" type="button" popovertarget="menu" popovertargetaction="hide">
+          <img src="medias/icones/bouton fermer.svg" alt="Fermer le menu">
+        </button>
+        <ul class="menu-list">
+          <li><a href="jeux.html" aria-current="page">Les jeux</a></li>
+          <li><a href="la-ludotheque.html">La ludothèque</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li aria-current="page">Les jeux</li>
+          </ol>
+        </nav>
+
+        <h1 class="hero-title" id="hero-title">Les jeux</h1>
+        <p class="hero-text">
+          Plus de 800 jeux à emprunter : en voici une sélection. Le catalogue complet se consulte sur place.
+        </p>
+      </section>
+
+      <section class="section filter-section" aria-labelledby="filter-title">
+        <form class="filter-form" action="jeux.html" method="get">
+          <h2 class="filter-title" id="filter-title">Filtrer les jeux</h2>
+
+          <div class="form-group">
+            <label for="game-type">Type *</label>
+            <select id="game-type" name="type" required>
+              <option value="tous">Tous les types</option>
+              <option value="cooperatif">Coopératif</option>
+              <option value="ambiance">Ambiance</option>
+              <option value="famille">Famille</option>
+              <option value="strategie">Stratégie</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="game-players">Joueurs *</label>
+            <select id="game-players" name="joueurs" required>
+              <option value="tous">Tous les nombres</option>
+              <option value="2">2 joueurs</option>
+              <option value="3-4">3 à 4 joueurs</option>
+              <option value="5-plus">5 joueurs et plus</option>
+            </select>
+          </div>
+
+          <button class="btn" type="submit">
+            Filtrer
+            <img src="medias/icones/icône.svg" alt="">
+          </button>
+        </form>
+
+        <p class="filter-note">
+          Cette page est statique : le bouton Filtrer recharge la page avec les critères dans l'URL, mais ne filtre pas encore les résultats.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="results-title">
+        <h2 class="section-title" id="results-title">6 jeux sélectionnés</h2>
+
+        <ul class="games-list">
+          <li>
+            <article class="game">
+              <img src="medias/img/lanterne-accueil.webp" alt="Joueurs déplaçant des cubes en bois sur un plateau de jeu de stratégie bordé de rangées de cartes à portraits sur une table" loading="lazy">
+              <section class="game-body">
+                <p class="game-category">Coopératif</p>
+                <h3 class="game-title"><a href="lanterne.html">Lanterne</a></h3>
+                <ul class="game-meta">
+                  <li><img src="medias/icones/groupe.svg" alt="">2 à 5 joueurs · dès 8 ans</li>
+                  <li><img src="medias/icones/horloge.svg" alt="">45 min</li>
+                </ul>
+              </section>
+            </article>
+          </li>
+
+          <li>
+            <article class="game">
+              <img src="medias/img/mots-en-fuite-page-jeu.webp" alt="Cartes à jouer illustrées étalées en éventail sur une table ronde en bois" loading="lazy">
+              <section class="game-body">
+                <p class="game-category">Ambiance</p>
+                <h3 class="game-title">Mots en fuite</h3>
+                <ul class="game-meta">
+                  <li><img src="medias/icones/groupe.svg" alt="">4 à 10 joueurs · dès 10 ans</li>
+                  <li><img src="medias/icones/horloge.svg" alt="">20 min</li>
+                </ul>
+              </section>
+            </article>
+          </li>
+
+          <li>
+            <article class="game">
+              <img src="medias/img/petits-batisseurs-accueil.webp" alt="Main d'un enfant assemblant des blocs de construction en bois colorés en forme de petites maisons sur une table" loading="lazy">
+              <section class="game-body">
+                <p class="game-category">Famille</p>
+                <h3 class="game-title">Les Petits Bâtisseurs</h3>
+                <ul class="game-meta">
+                  <li><img src="medias/icones/groupe.svg" alt="">2 à 4 joueurs · dès 6 ans</li>
+                  <li><img src="medias/icones/horloge.svg" alt="">30 min</li>
+                </ul>
+              </section>
+            </article>
+          </li>
+
+          <li>
+            <article class="game">
+              <img src="medias/img/archipel-accueil.webp" alt="Plateau de jeu de stratégie représentant une carte géographique parsemée de petits pions en bois colorés et bordée d'une rangée de cartes" loading="lazy">
+              <section class="game-body">
+                <p class="game-category">Stratégie</p>
+                <h3 class="game-title"><a href="archipel.html">Archipel</a></h3>
+                <ul class="game-meta">
+                  <li><img src="medias/icones/groupe.svg" alt="">2 à 4 joueurs · dès 12 ans</li>
+                  <li><img src="medias/icones/horloge.svg" alt="">1 h 30</li>
+                </ul>
+              </section>
+            </article>
+          </li>
+
+          <li>
+            <article class="game">
+              <img src="medias/img/tchou-tchou-page-jeu.webp" alt="Circuit de train en bois avec locomotives colorées, rails, sapins et petite gare" loading="lazy">
+              <section class="game-body">
+                <p class="game-category">Famille</p>
+                <h3 class="game-title">Tchou-tchou</h3>
+                <ul class="game-meta">
+                  <li><img src="medias/icones/groupe.svg" alt="">2 à 5 joueurs · dès 7 ans</li>
+                  <li><img src="medias/icones/horloge.svg" alt="">40 min</li>
+                </ul>
+              </section>
+            </article>
+          </li>
+
+          <li>
+            <article class="game">
+              <img src="medias/img/duel--page-jeu.avif" alt="Gros plan sur un échiquier en bois avec des pièces noires et blanches alignées face à face" loading="lazy">
+              <section class="game-body">
+                <p class="game-category">Stratégie</p>
+                <h3 class="game-title">Duel</h3>
+                <ul class="game-meta">
+                  <li><img src="medias/icones/groupe.svg" alt="">2 joueurs · dès 10 ans</li>
+                  <li><img src="medias/icones/horloge.svg" alt="">15 min</li>
+                </ul>
+              </section>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="medias/icones/logo-hexagone.svg" alt="">
+        Le Dé Rouge
+      </a>
+
+      <section class="footer-info">
+        <p><strong>Ludothèque associative</strong></p>
+        <p>7 place des Halles, 25400 Audincourt</p>
+        <p>
+          mercredi 14 h – 19 h · vendredi 17 h – 22 h<br>
+          samedi 10 h – 18 h
+        </p>
+      </section>
+
+      <ul class="footer-contact">
+        <li>
+          <img src="medias/icones/courriel.svg" alt="">
+          <a href="mailto:bonjour@lederouge.fr">
+            bonjour@lederouge.fr
+          </a>
+        </li>
+        <li>
+          <img src="medias/icones/telephone.svg" alt="">
+          <a href="tel:+33353010033">
+            03 53 01 00 33
+          </a>
+        </li>
+      </ul>
+
+      <nav aria-label="Navigation pied de page">
+        <ul class="footer-links">
+          <li><a href="jeux.html">Les jeux</a></li>
+          <li><a href="la-ludotheque.html">La ludothèque</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+
+      <p class="copyright">© 2027 Le Dé Rouge — association loi 1901</p>
+    </footer>
+  </body>
+</html>

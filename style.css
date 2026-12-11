@@ -1,0 +1,575 @@
+/* Couleur */
+:root {
+  /* Mode 1 */
+  /* color */
+  --quadrillage: #d5dbe3;
+  --bouton-cta: #3730a3;
+  --fond-cadre-titre: #e0e7ff;
+  --fond-primaire: #fafbfc;
+  --fond-secondaire: #eef1f5;
+  --fond-secondaire-sombre: #0f172a;
+  --icone-coche: #0e7490;
+  --texte-degrade-droit: #0a7c8c;
+  --texte-degrade-gauche: #312e81;
+  --texte-primaire: #0f172a;
+  --texte-chiffre-etape: #3730a3;
+  --texte-inverse: #f8fafc;
+  --texte-inverse-secondaire: #e0e7ff;
+  --texte-secondaire: #475569;
+}
+/* Typographie */
+:root {
+  /* Mode 1 */
+  /* number */
+  --taille-sm: 0.875rem;
+  --taille-base: 1rem;
+  --taille-lg: 1.1875rem;
+  --taille-xl: 1.4375rem;
+  --taille-2xl: 1.75rem;
+  --taille-3xl: 2.0625rem;
+  --graisse-regular: 400;
+  --graisse-semibold: 600;
+  --graisse-bold: 700;
+  --graisse-extrabold: 800;
+  /* string */
+  --type-sans-serif: "Public Sans", sans-serif;
+  --type-monospace: "Chivo Mono", monospace;
+}
+/* Espace */
+:root {
+  /* Mode 1 */
+  /* number */
+  --echelle-espacement-none: 0rem;
+  --echelle-espacement-base: 1.25rem;
+  --echelle-espacement-lg: 1.3125rem;
+  --echelle-espacement-xl: 1.5rem;
+  --echelle-espacement-3xl: 2rem;
+  --echelle-espacement-4xl: 6.8125rem;
+  --echelle-espacement-5xl: 7.75rem;
+  --echelle-espacement-6xl: 8.375rem;
+  --echelle-espacement-7xl: 9.375rem;
+  --echelle-espacement-8xl: 9.875rem;
+}
+/* Rayon */
+:root {
+  /* Mode 1 */
+  /* number */
+  --none: 0rem;
+  --base: 0.25rem;
+}
+
+
+@font-face {
+  font-family: "Public Sans";
+  src: url("medias/Fonts/Public-sans.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Chivo Mono";
+  src: url("medias/Fonts/Chivo-mono.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+
+.Titreh1{
+  background: linear-gradient(90deg, var(--texte-degrade-gauche) 0%, var(--texte-degrade-droit) 100%);
+}
+.Titreh1{
+  font-size: var(--taille-3xl);
+  font-family: var(--type-monospace);
+  line-height: 1.05;
+}
+.Titresite{
+  font-size: var(--taille-lg);
+  font-family: var(--type-monospace);
+  line-height: 1.25;
+}
+.Titrepartie{
+  font-size: var(--taille-sm);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-extrabold);
+  letter-spacing: 1px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.Titreh2{
+  font-size: var(--taille-2xl);
+  font-family: var(--type-monospace);
+  line-height: 1.1;
+}
+.bouton{
+  font-size: var(--taille-base);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-bold);
+  line-height: 1.2;
+}
+.Textecourant{
+  font-size: var(--taille-base);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-regular);
+  line-height: 1.55;
+}
+.Titrejeu{
+  font-size: var(--taille-lg);
+  font-family: var(--type-monospace);
+  line-height: 1.25;
+}
+.Descriptionjeu{
+  font-size: var(--taille-sm);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-regular);
+  line-height: 1.45;
+}
+.Citationettitre{
+  font-size: var(--taille-xl);
+  font-family: var(--type-monospace);
+  line-height: 1.2;
+}
+.Textefindepage{
+  font-size: var(--taille-sm);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-regular);
+  line-height: 1.45;
+}
+.Descriptifdbutdepage{
+  font-size: var(--taille-lg);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-regular);
+  line-height: 1.45;
+}
+.Chiffretape{
+  font-size: var(--taille-2xl);
+  font-family: var(--type-monospace);
+  line-height: 1.1;
+}
+.tapetexte{
+  font-size: var(--taille-lg);
+  font-family: var(--type-monospace);
+  line-height: 1.25;
+}
+.Textecourantengras{
+  font-size: var(--taille-base);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-bold);
+  line-height: 1.55;
+}
+.Titresitebasdepage{
+  font-size: var(--taille-xl);
+  font-family: var(--type-monospace);
+  line-height: 1.2;
+}
+.Fildarianne{
+  font-size: var(--taille-sm);
+  font-family: var(--type-sans-serif);
+  font-weight: var(--graisse-regular);
+  line-height: 1.45;
+}
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: var(--echelle-espacement-none);
+  font-family: var(--type-sans-serif);
+  font-size: var(--taille-base);
+  line-height: 1.55;
+  color: var(--texte-primaire);
+  background-color: var(--fond-primaire);
+  overflow-wrap: break-word; 
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2 {
+  margin: var(--echelle-espacement-none) var(--echelle-espacement-none) var(--taille-sm);
+  font-family: var(--type-monospace);
+  font-weight: var(--graisse-extrabold);
+  line-height: 1.1;
+}
+
+h3 {
+  margin: var(--echelle-espacement-none) var(--echelle-espacement-none) var(--taille-sm);
+  font-family: var(--type-monospace);
+  font-weight: var(--graisse-semibold);
+  line-height: 1.1;
+}
+
+p,
+ul,
+ol,
+dl,
+figure,
+blockquote {
+  margin: var(--echelle-espacement-none) var(--echelle-espacement-none) var(--echelle-espacement-base);
+}
+
+a {
+  color: inherit;
+}
+
+main > * {
+  padding-inline: var(--echelle-espacement-base);
+}
+
+
+/* En-tête (toutes les pages) */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--taille-sm) var(--echelle-espacement-base);
+  background-color: var(--fond-primaire);
+  border-bottom: 1px solid var(--quadrillage);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--base);
+  font-family: var(--type-monospace);
+  font-size: var(--taille-lg);
+  font-weight: var(--graisse-semibold);
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.logo img {
+  width: var(--echelle-espacement-xl);
+}
+
+.menu-button,
+.menu-close {
+  min-width: calc(var(--echelle-espacement-xl) + var(--echelle-espacement-base));
+  min-height: calc(var(--echelle-espacement-xl) + var(--echelle-espacement-base));
+  padding: var(--echelle-espacement-none);
+  border: var(--echelle-espacement-none);
+  background: none;
+  cursor: pointer;
+}
+
+.menu-list,
+.games-list,
+.game-meta,
+.steps-list,
+.footer-contact,
+.footer-links {
+  padding: var(--echelle-espacement-none);
+  list-style: none;
+}
+
+/* Menu mobile popover (toutes les pages) */
+.menu {
+  inset: var(--echelle-espacement-none);
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  margin: var(--echelle-espacement-none);
+  padding: var(--taille-sm) var(--echelle-espacement-base);
+  border: var(--echelle-espacement-none);
+  background-color: var(--fond-secondaire-sombre);
+  color: var(--texte-inverse);
+}
+
+.menu:popover-open {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-close {
+  align-self: flex-end;
+  margin-bottom: var(--echelle-espacement-3xl);
+}
+
+.menu-list li {
+  margin-bottom: var(--echelle-espacement-xl);
+}
+
+.menu-list a {
+  font-family: var(--type-monospace);
+  font-size: var(--taille-2xl);
+  font-weight: var(--graisse-extrabold);
+  text-decoration: none;
+}
+
+/* Sections & titres génériques */
+.section {
+  padding-block: var(--echelle-espacement-3xl);
+}
+
+.section-title {
+  font-size: var(--taille-2xl);
+  line-height: 1.1;
+}
+
+.lead {
+  margin-bottom: var(--echelle-espacement-xl);
+  color: var(--texte-secondaire);
+}
+
+.tag {
+  display: inline-block;
+  padding: var(--base) 0.625rem;
+  border-radius: var(--base);
+  background-color: var(--fond-cadre-titre);
+  color: var(--bouton-cta);
+  font-size: var(--taille-sm);
+  font-weight: var(--graisse-bold);
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Boutons-liens */
+.btn,
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--base);
+  min-height: calc(var(--echelle-espacement-xl) + var(--echelle-espacement-base));
+  padding: var(--taille-sm) var(--echelle-espacement-base);
+  border-radius: var(--base);
+  font: inherit;
+  font-weight: var(--graisse-bold);
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.btn {
+  border: 1px solid var(--bouton-cta);
+  background-color: var(--bouton-cta);
+  color: var(--texte-inverse);
+}
+
+.btn-outline {
+  width: 100%;
+  border: 1px solid var(--texte-primaire);
+  background: none;
+  color: var(--texte-primaire);
+}
+
+.btn img,
+.btn-outline img {
+  width: var(--taille-base);
+}
+
+/* Accroche d'accueil (Hero quadrillé) */
+.hero {
+  padding-block: var(--echelle-espacement-3xl);
+  background-color: var(--fond-primaire);
+  background-image:
+    linear-gradient(to right, var(--quadrillage) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--quadrillage) 1px, transparent 1px);
+  background-size: var(--echelle-espacement-xl) var(--echelle-espacement-xl);
+}
+
+.hero-title {
+  margin-bottom: var(--echelle-espacement-base);
+  font-size: var(--taille-3xl);
+  line-height: 1.05;
+  background: linear-gradient(90deg, var(--texte-degrade-gauche) 0%, var(--texte-degrade-droit) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-text {
+  margin-bottom: var(--echelle-espacement-xl);
+  font-size: var(--taille-lg);
+  line-height: 1.45;
+  color: var(--texte-secondaire);
+}
+
+.hero > img {
+  display: block;
+  width: 100%;
+  margin-top: var(--echelle-espacement-xl);
+  border-radius: var(--base);
+}
+
+/* Coups de cœur du moment (Cartes de jeux) */
+.favorites-section {
+  background-color: var(--fond-secondaire);
+}
+
+.game {
+  margin-bottom: var(--echelle-espacement-base);
+  border: 1px solid var(--quadrillage);
+  border-radius: var(--base);
+  background-color: var(--fond-primaire);
+  overflow: hidden;
+}
+
+.game > img {
+  display: block;
+  width: 100%;
+}
+
+.game-body {
+  padding: var(--echelle-espacement-base);
+}
+
+.game-category {
+  display: inline-block;
+  margin-bottom: var(--base);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--base);
+  background-color: var(--fond-cadre-titre);
+  color: var(--bouton-cta);
+  font-size: var(--taille-sm);
+  font-weight: var(--graisse-extrabold);
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.game-title {
+  margin-bottom: var(--taille-sm);
+  font-size: var(--taille-lg);
+  line-height: 1.25;
+}
+
+.game-title a {
+  text-decoration: none;
+}
+
+.game-meta {
+  margin-bottom: var(--echelle-espacement-none);
+  font-size: var(--taille-sm);
+  line-height: 1.45;
+  color: var(--texte-secondaire);
+}
+
+.game-meta li {
+  display: flex;
+  align-items: center;
+  gap: var(--base);
+  margin-bottom: var(--base);
+}
+
+.game-meta img {
+  width: var(--taille-base);
+}
+
+/* Étapes d'emprunt (Emprunter, comment ça marche ?) */
+.steps-list {
+  margin-top: var(--echelle-espacement-xl);
+  margin-bottom: var(--echelle-espacement-none);
+  counter-reset: etape;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: var(--echelle-espacement-3xl) 1fr;
+  column-gap: var(--taille-sm);
+  margin-bottom: var(--echelle-espacement-xl);
+  counter-increment: etape;
+}
+
+.step::before {
+  content: counter(etape);
+  grid-row: 1 / 3;
+  font-family: var(--type-monospace);
+  font-size: var(--taille-2xl);
+  font-weight: var(--graisse-extrabold);
+  line-height: 1.1;
+  color: var(--texte-chiffre-etape);
+}
+
+.step-title {
+  margin-bottom: var(--base);
+  font-size: var(--taille-lg);
+  line-height: 1.25;
+}
+
+.step p {
+  margin-bottom: var(--echelle-espacement-none);
+  color: var(--texte-secondaire);
+}
+
+/* Citation */
+.quote-section {
+  background-color: var(--fond-secondaire-sombre);
+  color: var(--texte-inverse);
+}
+
+.quote-section blockquote p {
+  font-family: var(--type-monospace);
+  font-size: var(--taille-xl);
+  font-weight: var(--graisse-semibold);
+  line-height: 1.2;
+}
+
+.quote-author {
+  margin-bottom: var(--echelle-espacement-none);
+  font-size: var(--taille-sm);
+  line-height: 1.45;
+  color: var(--texte-inverse-secondaire);
+}
+
+/* Pied de page (toutes les pages) */
+.site-footer {
+  padding: var(--echelle-espacement-3xl) var(--echelle-espacement-base);
+  background-color: var(--fond-secondaire-sombre);
+  color: var(--texte-inverse);
+  font-size: var(--taille-sm);
+  line-height: 1.45;
+}
+
+.site-footer .logo {
+  margin-bottom: var(--echelle-espacement-xl);
+  font-size: var(--taille-xl);
+  line-height: 1.2;
+}
+
+.footer-info {
+  margin-bottom: var(--echelle-espacement-xl);
+  color: var(--texte-inverse-secondaire);
+}
+
+.footer-info p {
+  margin-bottom: var(--base);
+}
+
+.footer-info strong {
+  color: var(--texte-inverse);
+}
+
+.footer-contact {
+  padding-bottom: var(--echelle-espacement-xl);
+  border-bottom: 1px solid var(--texte-secondaire);
+}
+
+.footer-contact li {
+  display: flex;
+  align-items: center;
+  gap: var(--base);
+  margin-bottom: var(--base);
+}
+
+.footer-contact img {
+  width: var(--taille-base);
+}
+
+.footer-contact a {
+  text-decoration: none;
+}
+
+.footer-links {
+  margin-bottom: var(--echelle-espacement-3xl);
+}
