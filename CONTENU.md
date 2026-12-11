@@ -258,7 +258,7 @@ Association Le Dé Rouge, loi 1901, 7 place des Halles, 25400 Audincourt. Direct
 
 **Hébergement**
 
-[À compléter : l’hébergeur réel de votre site, son adresse.]
+https://strong-eclair-9aaef7.netlify.app/
 
 **Données personnelles**
 

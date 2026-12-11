@@ -12,7 +12,7 @@
 
 - **Nom** : Heloise MICHEL
 - **Groupe** : Gr B1
-- **URL du site** :
+- **URL du site** : https://le-de-rouge-1.netlify.app/
 - **URL Figma** : https://www.figma.com/design/WGi11nV5QX8wmPQbqePGkC
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
