@@ -95,98 +95,130 @@
   font-display: swap;
 }
 
-
-.Titreh1{
-  background: linear-gradient(90deg, var(--texte-degrade-gauche) 0%, var(--texte-degrade-droit) 100%);
-}
-.Titreh1{
-  font-size: var(--taille-3xl);
+.Titreh1,
+.Titreh2,
+.Chiffretape,
+h1,
+h2,
+.menu-list a,
+.step::before {
   font-family: "Chivo Mono ExtraBold", monospace;
+  font-weight: 800;
+}
+
+.Titresite,
+.Titrejeu,
+.Citationettitre,
+.tapetexte,
+.Titresitebasdepage,
+h3,
+.logo,
+.quote-section blockquote p,
+.spec-item dd {
+  font-family: "Chivo Mono SemiBold", monospace;
+  font-weight: 600;
+}
+
+.Titrepartie,
+.game-category {
+  font-family: "Public Sans ExtraBold", sans-serif;
+  font-weight: 800;
+}
+
+.bouton,
+.Textecourantengras,
+.tag,
+strong,
+.spec-item dt,
+.contact-form label,
+.form-group label {
+  font-family: "Public Sans Bold", sans-serif;
+  font-weight: 700;
+}
+
+.Textecourant,
+.Descriptionjeu,
+.Textefindepage,
+.Descriptifdbutdepage,
+.Fildarianne,
+body {
+  font-family: "Public Sans Regular", sans-serif;
+  font-weight: 400;
+}
+
+.Titreh1,
+.hero-title {
+  background: linear-gradient(90deg, var(--texte-degrade-gauche) 0%, var(--texte-degrade-droit) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.Titreh1 {
+  font-size: var(--taille-3xl);
   line-height: 1.05;
 }
 .Titresite{
   font-size: var(--taille-lg);
-  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.25;
 }
 .Titrepartie{
   font-size: var(--taille-sm);
-  font-family: "Public Sans ExtraBold", sans-serif;
-  font-weight: 800;
   letter-spacing: 1px;
   line-height: 1.2;
   text-transform: uppercase;
 }
 .Titreh2{
   font-size: var(--taille-2xl);
-  font-family: "Chivo Mono ExtraBold", monospace;
   line-height: 1.1;
 }
 .bouton{
   font-size: var(--taille-base);
-  font-family: "Public Sans Bold", sans-serif;
-  font-weight: 700;
   line-height: 1.2;
 }
 .Textecourant{
   font-size: var(--taille-base);
-  font-family: "Public Sans Regular", sans-serif;
-  font-weight: 400;
   line-height: 1.55;
 }
 .Titrejeu{
   font-size: var(--taille-lg);
-  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.25;
 }
 .Descriptionjeu{
   font-size: var(--taille-sm);
-  font-family: "Public Sans Regular", sans-serif;
-  font-weight: 400;
   line-height: 1.45;
 }
 .Citationettitre{
   font-size: var(--taille-xl);
-  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.2;
 }
 .Textefindepage{
   font-size: var(--taille-sm);
-  font-family: "Public Sans Regular", sans-serif;
-  font-weight: 400;
   line-height: 1.45;
 }
 .Descriptifdbutdepage{
   font-size: var(--taille-lg);
-  font-family: "Public Sans Regular", sans-serif;
-  font-weight: 400;
   line-height: 1.45;
 }
 .Chiffretape{
   font-size: var(--taille-2xl);
-  font-family: "Chivo Mono ExtraBold", monospace;
   line-height: 1.1;
 }
 .tapetexte{
   font-size: var(--taille-lg);
-  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.25;
 }
 .Textecourantengras{
   font-size: var(--taille-base);
-  font-family: "Public Sans Bold", sans-serif;
-  font-weight: 700;
   line-height: 1.55;
 }
 .Titresitebasdepage{
   font-size: var(--taille-xl);
-  font-family: "Chivo Mono SemiBold", monospace;
   line-height: 1.2;
 }
 .Fildarianne{
   font-size: var(--taille-sm);
-  font-family: "Public Sans Regular", sans-serif;
-  font-weight: 400;
   line-height: 1.45;
 }
 
@@ -199,7 +231,6 @@
 
 body {
   margin: var(--echelle-espacement-none);
-  font-family: "Public Sans Regular", sans-serif;
   font-size: var(--taille-base);
   line-height: 1.55;
   color: var(--texte-primaire);
@@ -220,17 +251,6 @@ h3 {
   line-height: 1.1;
 }
 
-h1,
-h2 {
-  font-family: "Chivo Mono ExtraBold", monospace;
-  font-weight: 800;
-}
-
-h3 {
-  font-family: "Chivo Mono SemiBold", monospace;
-  font-weight: 600;
-}
-
 p,
 ul,
 ol,
@@ -242,10 +262,6 @@ blockquote {
 
 a {
   color: inherit;
-}
-
-strong {
-  font-family: "Public Sans Bold", sans-serif;
 }
 
 main > * {
@@ -267,9 +283,8 @@ main > * {
   display: inline-flex;
   align-items: center;
   gap: var(--base);
-  font-family: "Chivo Mono SemiBold", monospace;
+  color: var(--texte-primaire);
   font-size: var(--taille-lg);
-  font-weight: 600;
   line-height: 1.25;
   text-decoration: none;
 }
@@ -293,7 +308,12 @@ main > * {
 .game-meta,
 .steps-list,
 .footer-contact,
-.footer-links {
+.footer-links,
+.checklist,
+.gallery-list,
+.team-list,
+.partners-list,
+.contact-details {
   padding: var(--echelle-espacement-none);
   list-style: none;
 }
@@ -327,9 +347,7 @@ main > * {
 }
 
 .menu-list a {
-  font-family: "Chivo Mono ExtraBold", monospace;
   font-size: var(--taille-2xl);
-  font-weight: 800;
   text-decoration: none;
 }
 
@@ -353,10 +371,8 @@ main > * {
   padding: var(--base) 0.625rem;
   border-radius: var(--base);
   background-color: var(--fond-cadre-titre);
-  color: var(--bouton-cta);
+  color: var(--texte-primaire);
   font-size: var(--taille-sm);
-  font-family: "Public Sans Bold", sans-serif;
-  font-weight: 700;
   line-height: 1.2;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -392,6 +408,12 @@ main > * {
   color: var(--texte-primaire);
 }
 
+.btn-big {
+  min-height: 3.25rem;
+  padding-inline: var(--echelle-espacement-xl);
+  font-size: var(--taille-lg);
+}
+
 .btn img,
 .btn-outline img {
   width: var(--taille-base);
@@ -407,14 +429,19 @@ main > * {
   background-size: var(--echelle-espacement-xl) var(--echelle-espacement-xl);
 }
 
+.bandeau-annonce {
+  margin-inline: calc(0rem - var(--echelle-espacement-base));
+  padding: var(--base) var(--echelle-espacement-base);
+  border-radius: var(--base);
+  background-color: var(--bouton-cta);
+  color: var(--texte-inverse);
+  text-align: left;
+}
+
 .hero-title {
   margin-bottom: var(--echelle-espacement-base);
   font-size: var(--taille-3xl);
   line-height: 1.05;
-  background: linear-gradient(90deg, var(--texte-degrade-gauche) 0%, var(--texte-degrade-droit) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
 }
 
 .hero-text {
@@ -424,15 +451,20 @@ main > * {
   color: var(--texte-secondaire);
 }
 
-.hero > img {
+.hero > img,
+.game > img {
   display: block;
   width: 100%;
+}
+
+.hero > img {
   margin-top: var(--echelle-espacement-xl);
   border-radius: var(--base);
 }
 
 /* Coups de cœur du moment (Cartes de jeux) */
-.favorites-section {
+.favorites-section,
+.filter-section {
   background-color: var(--fond-secondaire);
 }
 
@@ -442,11 +474,6 @@ main > * {
   border-radius: var(--base);
   background-color: var(--fond-primaire);
   overflow: hidden;
-}
-
-.game > img {
-  display: block;
-  width: 100%;
 }
 
 .game-body {
@@ -459,10 +486,8 @@ main > * {
   padding: 0.2rem 0.5rem;
   border-radius: var(--base);
   background-color: var(--fond-cadre-titre);
-  color: var(--bouton-cta);
+  color: var(--texte-primaire);
   font-size: var(--taille-sm);
-  font-family: "Public Sans ExtraBold", sans-serif;
-  font-weight: 800;
   line-height: 1.2;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -514,9 +539,7 @@ main > * {
 .step::before {
   content: counter(etape);
   grid-row: 1 / 3;
-  font-family: "Chivo Mono ExtraBold", monospace;
   font-size: var(--taille-2xl);
-  font-weight: 800;
   line-height: 1.1;
   color: var(--texte-chiffre-etape);
 }
@@ -539,9 +562,7 @@ main > * {
 }
 
 .quote-section blockquote p {
-  font-family: "Chivo Mono SemiBold", monospace;
   font-size: var(--taille-xl);
-  font-weight: 600;
   line-height: 1.2;
 }
 
@@ -563,8 +584,23 @@ main > * {
 
 .site-footer .logo {
   margin-bottom: var(--echelle-espacement-xl);
+  color: var(--texte-inverse-secondaire);
   font-size: var(--taille-xl);
   line-height: 1.2;
+}
+
+.site-footer .logo img {
+  display: none;
+}
+
+.site-footer .logo::before {
+  content: "";
+  flex: 0 0 var(--echelle-espacement-xl);
+  width: var(--echelle-espacement-xl);
+  height: var(--echelle-espacement-xl);
+  background-color: var(--texte-inverse-secondaire);
+  -webkit-mask: url("medias/icones/logo-hexagone.svg") center / contain no-repeat;
+  mask: url("medias/icones/logo-hexagone.svg") center / contain no-repeat;
 }
 
 .footer-info {
@@ -602,4 +638,307 @@ main > * {
 
 .footer-links {
   margin-bottom: var(--echelle-espacement-3xl);
+}
+
+/* Navigation secondaire */
+.breadcrumb {
+  margin-bottom: var(--echelle-espacement-base);
+  color: var(--texte-secondaire);
+  font-size: var(--taille-sm);
+}
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.375rem;
+  color: var(--texte-secondaire);
+}
+
+.breadcrumb a {
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Pages de jeu */
+.hero-figure {
+  margin: var(--echelle-espacement-xl) 0 0;
+}
+
+.hero-figure img,
+.gallery-list img,
+.location-map {
+  display: block;
+  width: 100%;
+  border-radius: var(--base);
+}
+
+.hero-figure figcaption {
+  margin-top: var(--base);
+  color: var(--texte-secondaire);
+  font-size: var(--taille-sm);
+}
+
+.hero-video {
+  display: block;
+  width: 100%;
+  max-width: 48rem;
+  margin-top: var(--echelle-espacement-xl);
+  border-radius: var(--base);
+}
+
+.game-specs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: var(--taille-sm);
+  margin: 0 0 var(--echelle-espacement-xl);
+  padding: 0;
+}
+
+.spec-item {
+  padding: var(--echelle-espacement-base);
+  border: 1px solid var(--quadrillage);
+  border-radius: var(--base);
+  background-color: var(--fond-secondaire);
+}
+
+.spec-item dt {
+  color: var(--texte-secondaire);
+  font-size: var(--taille-sm);
+}
+
+.spec-item dd {
+  margin: var(--base) 0 0;
+}
+
+.checklist li {
+  display: grid;
+  grid-template-columns: var(--taille-base) 1fr;
+  gap: var(--taille-sm);
+  align-items: start;
+  margin-bottom: var(--echelle-espacement-base);
+}
+
+.checklist img,
+.contact-details img {
+  width: var(--taille-base);
+}
+
+.gallery-list img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Formulaires et coordonnées */
+.contact-form,
+.filter-form {
+  padding: var(--echelle-espacement-base);
+  border: 1px solid var(--quadrillage);
+  border-radius: var(--base);
+  background-color: var(--fond-primaire);
+}
+
+.field,
+.form-group {
+  margin-bottom: var(--echelle-espacement-base);
+}
+
+.contact-form label,
+.form-group label {
+  display: block;
+  margin-bottom: var(--base);
+}
+
+.contact-form input:not([type="checkbox"]),
+.contact-form select,
+.contact-form textarea,
+.form-group select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--quadrillage);
+  border-radius: var(--base);
+  background-color: var(--fond-primaire);
+  color: var(--texte-primaire);
+  font: inherit;
+}
+
+.contact-form textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.contact-form input[type="checkbox"] {
+  width: var(--taille-base);
+  height: var(--taille-base);
+  margin: 0 var(--base) 0 0;
+  accent-color: var(--bouton-cta);
+  vertical-align: middle;
+}
+
+.contact-form input[type="checkbox"] + label {
+  display: inline;
+}
+
+.contact-form :focus-visible,
+.filter-form :focus-visible {
+  outline: 3px solid var(--icone-coche);
+  outline-offset: 2px;
+}
+
+.form-help {
+  display: block;
+  margin-top: var(--base);
+  color: var(--texte-secondaire);
+  font-size: var(--taille-sm);
+}
+
+.filter-form {
+  display: grid;
+  gap: var(--echelle-espacement-base);
+}
+
+.filter-title {
+  margin-bottom: 0;
+  font-size: var(--taille-xl);
+}
+
+.filter-form .form-group {
+  margin-bottom: 0;
+}
+
+.filter-note {
+  margin: var(--echelle-espacement-base) 0 0;
+  color: var(--texte-secondaire);
+  font-size: var(--taille-sm);
+}
+
+.contact-details {
+  margin-bottom: var(--echelle-espacement-xl);
+}
+
+.contact-details li {
+  display: flex;
+  align-items: center;
+  gap: var(--taille-sm);
+  margin-bottom: var(--echelle-espacement-base);
+}
+
+.contact-details img {
+  flex: 0 0 var(--taille-base);
+}
+
+.contact-details .contact-icon {
+  flex: 0 0 var(--taille-base);
+  width: var(--taille-base);
+  height: var(--taille-base);
+  background-color: var(--texte-secondaire);
+  -webkit-mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.contact-details .contact-icon-email {
+  -webkit-mask-image: url("medias/icones/courriel.svg");
+  mask-image: url("medias/icones/courriel.svg");
+}
+
+.contact-details .contact-icon-phone {
+  -webkit-mask-image: url("medias/icones/telephone.svg");
+  mask-image: url("medias/icones/telephone.svg");
+}
+
+.location-map {
+  border: 1px solid var(--quadrillage);
+}
+
+/* Équipe et partenaires */
+.gallery-list,
+.team-list,
+.partners-list {
+  display: grid;
+  gap: var(--echelle-espacement-base);
+}
+
+.partners-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--base);
+}
+
+
+.partners-list li {
+  padding: var(--echelle-espacement-base);
+  border: 1px solid var(--quadrillage);
+  border-radius: var(--base);
+}
+
+
+.member-name {
+  margin-bottom: var(--base);
+  font-size: var(--taille-lg);
+}
+
+.member-role {
+  margin-bottom: 0;
+  color: var(--texte-secondaire);
+}
+
+.partners-list li {
+  display: flex;
+  min-height: 6rem;
+  align-items: center;
+  justify-content: center;
+  padding: var(--base);
+  background-color: var(--fond-primaire);
+}
+
+.partners-list img {
+  display: block;
+  max-width: 100%;
+  max-height: 4rem;
+  object-fit: contain;
+}
+
+@media (min-width: 48rem) {
+  .gallery-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-title,
+  .filter-form .btn {
+    grid-column: 1 / -1;
+  }
+
+  .filter-form .btn {
+    justify-self: start;
+  }
+
+  .team-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .partners-list {
+    gap: var(--echelle-espacement-base);
+  }
+
+  .partners-list li {
+    padding: var(--echelle-espacement-base);
+  }
 }
